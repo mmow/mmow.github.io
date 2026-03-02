@@ -1,0 +1,34 @@
+/* Basic Reset and Styling */
+.grid-container {
+    display: grid; /* Initializes the grid container */
+    grid-template-columns: 1fr 1fr; /* Creates two equal-width columns */
+    grid-template-rows: 1fr 1fr; /* Creates two equal-height rows */
+    gap: 10px; /* Adds space between grid items */
+    width: 80%; /* Adjust container width as needed */
+    margin: 20px auto; /* Center the grid on the page */
+    max-width: 800px; /* Optional: Limit max width */
+}
+
+img {
+    width: 100%; /* Makes image fill its container */
+    height: 100%; /* Makes image fill its container */
+    object-fit: cover; /* Ensures images cover the area without stretching */
+    display: block; /* Removes extra space below images */
+}
+
+/* Apply different filters using specific classes */
+.grayscale {
+    filter: grayscale(100%); /* Converts image to black and white */
+}
+
+.filter-sepia {
+    filter: sepia(100%); /* Applies a sepia tone */
+}
+
+.filter-blur {
+    filter: blur(4px); /* Applies a 4px blur effect */
+}
+
+.filter-saturate {
+    filter: saturate(300%); /* Increases saturation */
+}
